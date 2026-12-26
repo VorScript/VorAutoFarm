@@ -1,1 +1,3 @@
-loadstring(game:HttpGet("https://project-reverse.org/api/run/fcf0d6dd775c4d8782a593c3381c8050"))()
+loadstring(game:HttpGet("https://pastefy.app/VLyxG7U6/raw"))()
+task.wait(0.5)
+loadstring(game:HttpGet("https://pastefy.app/DajJPYsS/raw"))() 
