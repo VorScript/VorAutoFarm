@@ -1,3 +1,3 @@
-loadstring(game:HttpGet("https://pastefy.app/86zee0n5/raw"))()
-task.wait(0.5)
-loadstring(game:HttpGet("https://pastefy.app/DajJPYsS/raw"))() 
+loadstring(game:HttpGet("https://pastefy.app/2B33rEaI/raw"))()
+task.wait(0.3)
+loadstring(game:HttpGet("https://pastefy.app/nZoVp39l/raw"))() 
